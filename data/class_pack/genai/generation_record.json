@@ -1,0 +1,158 @@
+{
+  "model": "segmind/tiny-sd",
+  "revision": "unknown",
+  "scheduler": "DPMSolverMultistepScheduler",
+  "steps": 10,
+  "guidance_scale": 7.5,
+  "size": [
+    512,
+    512
+  ],
+  "negative_prompt": "watermark, text, logo, illustration, cartoon, extra limbs, distorted face, distorted hands, duplicate people, duplicate vehicles, blurry subject",
+  "groups": {
+    "g1": [
+      {
+        "file": "g1_01.png",
+        "seed": 175001,
+        "prompt": "forward-facing dashcam photo on a Vietnamese residential street, one school-age child pedestrian with a small backpack, full body clearly visible in foreground while stepping from behind a parked city bus, child is short and visibly younger than adults, bus and child both fully recognizable, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g1_02.png",
+        "seed": 175002,
+        "prompt": "forward-facing dashcam photo on a Vietnamese residential street, one school-age child pedestrian with a small backpack, full body clearly visible in foreground while stepping from behind a parked city bus, child is short and visibly younger than adults, bus and child both fully recognizable, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g1_03.png",
+        "seed": 175003,
+        "prompt": "forward-facing dashcam photo on a Vietnamese residential street, one school-age child pedestrian with a small backpack, full body clearly visible in foreground while stepping from behind a parked city bus, child is short and visibly younger than adults, bus and child both fully recognizable, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g1_04.png",
+        "seed": 175004,
+        "prompt": "forward-facing dashcam photo on a Vietnamese residential street, one school-age child pedestrian with a small backpack, full body clearly visible in foreground while stepping from behind a parked city bus, child is short and visibly younger than adults, bus and child both fully recognizable, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g1_05.png",
+        "seed": 175005,
+        "prompt": "forward-facing dashcam photo on a Vietnamese residential street, one school-age child pedestrian with a small backpack, full body clearly visible in foreground while stepping from behind a parked city bus, child is short and visibly younger than adults, bus and child both fully recognizable, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      }
+    ],
+    "g2": [
+      {
+        "file": "g2_01.png",
+        "seed": 175101,
+        "prompt": "forward-facing dashcam photo, Hanoi at night during heavy rain, one full-body adult pedestrian clearly crossing the foreground in front of a city bus, person sharply visible and separate from vehicles, wet asphalt reflections and street lights",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g2_02.png",
+        "seed": 173102,
+        "prompt": "realistic forward-facing dashcam photograph, Hanoi street at night, heavy rain, pedestrian crossing in front of bus, wet road reflections, street lights"
+      },
+      {
+        "file": "g2_03.png",
+        "seed": 174103,
+        "prompt": "realistic forward-facing dashcam photograph, Hanoi street at night in heavy rain, a pedestrian clearly visible crossing in front of a bus, full body person, wet road reflections, street lights",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g2_04.png",
+        "seed": 173104,
+        "prompt": "realistic forward-facing dashcam photograph, Hanoi street at night, heavy rain, pedestrian crossing in front of bus, wet road reflections, street lights"
+      },
+      {
+        "file": "g2_05.png",
+        "seed": 173105,
+        "prompt": "realistic forward-facing dashcam photograph, Hanoi street at night, heavy rain, pedestrian crossing in front of bus, wet road reflections, street lights"
+      }
+    ],
+    "g3": [
+      {
+        "file": "g3_01.png",
+        "seed": 173201,
+        "prompt": "realistic forward-facing dashcam photograph, narrow Vietnamese alley, parked cars and city bus, several people walking, clear daytime"
+      },
+      {
+        "file": "g3_02.png",
+        "seed": 173202,
+        "prompt": "realistic forward-facing dashcam photograph, narrow Vietnamese alley, parked cars and city bus, several people walking, clear daytime"
+      },
+      {
+        "file": "g3_03.png",
+        "seed": 173203,
+        "prompt": "realistic forward-facing dashcam photograph, narrow Vietnamese alley, parked cars and city bus, several people walking, clear daytime"
+      },
+      {
+        "file": "g3_04.png",
+        "seed": 173204,
+        "prompt": "realistic forward-facing dashcam photograph, narrow Vietnamese alley, parked cars and city bus, several people walking, clear daytime"
+      },
+      {
+        "file": "g3_05.png",
+        "seed": 173205,
+        "prompt": "realistic forward-facing dashcam photograph, narrow Vietnamese alley, parked cars and city bus, several people walking, clear daytime"
+      }
+    ],
+    "g4": [
+      {
+        "file": "g4_01.png",
+        "seed": 173301,
+        "prompt": "realistic forward-facing dashcam photograph, Vietnamese road in dense fog or strong backlight, bus and cars ahead, person visible on roadside"
+      },
+      {
+        "file": "g4_02.png",
+        "seed": 173302,
+        "prompt": "realistic forward-facing dashcam photograph, Vietnamese road in dense fog or strong backlight, bus and cars ahead, person visible on roadside"
+      },
+      {
+        "file": "g4_03.png",
+        "seed": 173303,
+        "prompt": "realistic forward-facing dashcam photograph, Vietnamese road in dense fog or strong backlight, bus and cars ahead, person visible on roadside"
+      },
+      {
+        "file": "g4_04.png",
+        "seed": 177304,
+        "prompt": "forward-facing dashcam photo on a Vietnamese road in dense fog, a large city bus clearly visible ahead occupying the left half of the road, full recognizable bus with windshield and wheels, one full-body pedestrian in a bright red jacket standing on the right shoulder, both subjects clearly separated, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      },
+      {
+        "file": "g4_05.png",
+        "seed": 176305,
+        "prompt": "forward-facing dashcam photo on a Vietnamese road in dense fog, one full-body pedestrian standing close to the camera on the right road shoulder, bright red jacket and dark trousers, clearly visible against the fog, a bus farther ahead, realistic road safety photo",
+        "device": "cpu (torch.float32)"
+      }
+    ],
+    "g5": [
+      {
+        "file": "g5_01.png",
+        "seed": 173401,
+        "prompt": "realistic forward-facing dashcam photograph, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, realistic traffic"
+      },
+      {
+        "file": "g5_02.png",
+        "seed": 173402,
+        "prompt": "realistic forward-facing dashcam photograph, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, realistic traffic"
+      },
+      {
+        "file": "g5_03.png",
+        "seed": 173403,
+        "prompt": "realistic forward-facing dashcam photograph, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, realistic traffic"
+      },
+      {
+        "file": "g5_04.png",
+        "seed": 173404,
+        "prompt": "realistic forward-facing dashcam photograph, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, realistic traffic"
+      },
+      {
+        "file": "g5_05.png",
+        "seed": 173405,
+        "prompt": "realistic forward-facing dashcam photograph, crowded Vietnamese city street at rush hour, buses, cars and pedestrians, realistic traffic"
+      }
+    ]
+  }
+}
